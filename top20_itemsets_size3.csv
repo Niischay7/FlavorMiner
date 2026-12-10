@@ -1,0 +1,21 @@
+ingredient_1,ingredient_2,ingredient_3,count,support
+butter,salt,sugar,555,0.0555
+flour,salt,sugar,537,0.0537
+butter,flour,salt,510,0.051
+eggs,salt,sugar,495,0.0495
+butter,eggs,salt,468,0.0468
+baking powder,salt,sugar,435,0.0435
+butter,eggs,sugar,416,0.0416
+eggs,flour,salt,405,0.0405
+butter,flour,sugar,400,0.04
+baking powder,flour,salt,379,0.0379
+baking powder,eggs,salt,368,0.0368
+baking soda,salt,sugar,363,0.0363
+eggs,flour,sugar,349,0.0349
+baking powder,butter,salt,348,0.0348
+baking soda,eggs,salt,345,0.0345
+baking soda,flour,salt,339,0.0339
+butter,milk,salt,339,0.0339
+baking powder,flour,sugar,316,0.0316
+baking powder,baking soda,salt,315,0.0315
+butter,eggs,flour,306,0.0306
