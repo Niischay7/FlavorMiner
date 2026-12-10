@@ -1,8 +1,10 @@
-# Frequent Ingredient Itemsets & Random Control Cuisines
+# FlavorMiner
+
+### Frequent Ingredient Itemsets & Random Control Cuisines
 
 This project mines **frequent ingredient combinations** with a from-scratch **Apriori** implementation. It then builds **randomised "control" cuisines** to test which statistical patterns of real recipes come from chance and which come from culinary structure.
 
-> Course project: Computational Gastronomy (CGAS), Assignment 2 (Group 54). It uses the 10,000-recipe dataset built in [Assignment 1](https://github.com/Niischay7/recipe-scraping-ingredient-ner).
+> Course project: Computational Gastronomy (CGAS), Assignment 2 (Group 54). It uses the 10,000-recipe dataset built in [PantryParser](https://github.com/Niischay7/PantryParser).
 
 ## Highlights
 
